@@ -2,6 +2,9 @@
 
 **Document security** made simple with comprehensive watermarking solutions. This repository contains practical examples demonstrating how to **add watermark**, **create watermark**, **remove watermark**, and implement **invisible watermarking for documents** using GroupDocs.Watermark for .NET.
 
+> **Use it from AI agents.** [GroupDocs.Watermark MCP Server](https://products.groupdocs.com/watermark/mcp/)
+> exposes this library to Claude, Cursor and GitHub Copilot as local tools: `dnx GroupDocs.Watermark.Mcp --yes`.
+
 ## 🔐 Document Security & Content Protection Features
 
 **Protect documents with watermarks** across 40+ file formats with enterprise-grade **content protection with watermarking** capabilities:
